@@ -3,13 +3,163 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Essential -->
+  <title>EJU Score Tracker — 일본유학시험 모의고사 점수 AI 분석 · 기출 트렌드 · 오답 진단</title>
+  <meta name="description" content="EJU(일본유학시험) 모의고사 점수를 기록하고 AI로 분석하는 무료 PWA 앱. 회차별 성장 추이, 종합과목 38문항 오답 진단, 20개년 기출 트렌드 분석을 제공합니다. macOS·iOS·Android·Windows에서 설치 없이 사용 가능." />
+  <meta name="keywords" content="EJU, 일본유학시험, 일본대학입시, 모의고사, 점수관리, 스코어트래커, AI분석, 오답진단, 기출트렌드, 종합과목, 일본어청해, 일본어독해, EJU앱, eju스코어, 에쥬, 스코어앱, PWA, 무료앱" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="author" content="이강민 (Lee Kangmin)" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="naverbot" content="index, follow" />
+  <meta name="content-language" content="ko" />
+  <meta name="rating" content="General" />
+
+  <!-- Naver Search Advisor Verification -->
+  <meta name="naver-site-verification" content="naver825b1257a94152b6a9caf5a0dabcefac.html" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://leekangmmin.github.io/" />
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="ko" href="https://leekangmmin.github.io/" />
+  <link rel="alternate" hreflang="ja" href="https://leekangmmin.github.io/" />
+  <link rel="alternate" hreflang="x-default" href="https://leekangmmin.github.io/" />
+
+  <!-- Open Graph / Facebook / KakaoTalk -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://leekangmmin.github.io/" />
+  <meta property="og:site_name" content="EJU Score Tracker" />
+  <meta property="og:title" content="EJU Score Tracker — 日本留学試験 점수 관리 · AI 오답 분석 · PWA" />
+  <meta property="og:description" content="EJU 일본유학시험 모의고사 점수 기록, 회차별 성장 추이, AI 시험지 분석, 종합과목 38문항 오답 진단. macOS·iOS·Android PWA 무료 앱." />
+  <meta property="og:image" content="https://leekangmmin.github.io/EJUScore/app-cover.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/svg+xml" />
+  <meta property="og:image:alt" content="EJU Score Tracker — EJU 모의고사 점수 AI 분석 앱 프리미엄 커버" />
+  <meta property="og:locale" content="ko_KR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://leekangmmin.github.io/" />
+  <meta name="twitter:title" content="EJU Score Tracker — 日本留学試験 점수 관리 · AI 오답 분석 · PWA" />
+  <meta name="twitter:description" content="EJU 일본유학시험 모의고사 점수 기록, 회차별 성장 추이, AI 시험지 분석, 종합과목 38문항 오답 진단. macOS·iOS·Android PWA 무료 앱." />
+  <meta name="twitter:image" content="https://leekangmmin.github.io/EJUScore/app-cover.svg" />
+  <meta name="twitter:image:alt" content="EJU Score Tracker — EJU 모의고사 점수 AI 분석 앱 프리미엄 커버" />
+
+  <!-- PWA / Mobile -->
+  <link rel="manifest" href="/EJUScore/manifest.json" />
+  <meta name="theme-color" content="#f0a030" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="EJU 스코어" />
+  <link rel="apple-touch-icon" href="/EJUScore/icon-192.png" />
+  <link rel="apple-touch-startup-image" href="/EJUScore/icon-512.png" />
+  <link rel="icon" type="image/svg+xml" href="/EJUScore/favicon.svg" />
+
+  <!-- DNS Prefetch / Preconnect for performance -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+  <!-- JSON-LD Structured Data: WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "EJU Score Tracker",
+    "alternateName": ["EJU 스코어 트래커", "EJU스코어", "EJU 점수 관리 앱", "EJU 모의고사 트래커"],
+    "url": "https://leekangmmin.github.io/",
+    "description": "EJU 일본유학시험 모의고사 점수 기록, 회차별 성장 추이, AI 시험지 분석, 종합과목 38문항 오답 진단. macOS·iOS·Android PWA 무료 앱.",
+    "applicationCategory": "EducationApplication",
+    "operatingSystem": "Android, iOS, Windows, macOS, Linux (PWA)",
+    "browserRequirements": "Requires modern browser with JavaScript enabled",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "이강민 (Lee Kangmin)",
+      "url": "https://github.com/leekangmmin"
+    },
+    "inLanguage": ["ko", "ja", "en"],
+    "keywords": "EJU, 일본유학시험, 모의고사, 점수관리, AI분석, 일본어, 종합과목, 오답진단, 기출트렌드, PWA, eju스코어, 에쥬, 스코어앱"
+  }
+  </script>
+
+  <!-- Redirect users to the app (CLIENT-SIDE ONLY, search bots ignore this) -->
   <meta http-equiv="refresh" content="0; url=https://leekangmmin.github.io/EJUScore/" />
-  <title>EJU Score Tracker</title>
   <script>
     window.location.href = "https://leekangmmin.github.io/EJUScore/";
   </script>
 </head>
 <body>
-  <p><a href="https://leekangmmin.github.io/EJUScore/">EJU Score Tracker로 이동</a></p>
+  <!--
+    이 콘텐츠는 검색 엔진 크롤러가 읽습니다.
+    JavaScript를 지원하는 일반 사용자는 자동으로 /EJUScore/로 리디렉션됩니다.
+  -->
+
+  <div style="max-width: 800px; margin: 0 auto; padding: 40px 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #e8eaf6; background: #07070e; min-height: 100vh;">
+    <h1 style="font-size: 28px; font-weight: 700; color: #f0a030; margin-bottom: 8px;">EJU Score Tracker</h1>
+    <p style="font-size: 16px; color: #98a2b3; margin-bottom: 32px;">
+      일본유학시험(EJU) 모의고사 점수 관리 및 AI 분석 앱
+    </p>
+
+    <h2 style="font-size: 20px; color: #f5f7fa; margin-top: 32px; margin-bottom: 12px;">📊 주요 기능</h2>
+    <ul style="line-height: 1.8; color: #c0c4cc; padding-left: 20px;">
+      <li><strong>점수 기록 및 추이:</strong> EJU 일본어(독해/청해), 종합과목, 수학 코스1 점수를 회차별로 기록하고 성장 그래프 확인</li>
+      <li><strong>AI 시험지 분석:</strong> 스캔/사진 업로드 시 Tesseract.js OCR + AI 4단계 파이프라인으로 문제 자동 분류</li>
+      <li><strong>종합과목 38문항 완전 분석:</strong> 지리(1~8), 역사(9~16), 정치(17~24), 경제(25~32), 사회(33~38) 각 문항별 개별 매칭 및 오답 진단</li>
+      <li><strong>20개년 기출 트렌드:</strong> 2002~2025년 EJU 기출 데이터 기반 출제 경향 대시보드</li>
+      <li><strong>오답 사진 변환:</strong> 틀린 문제 사진 촬영 → 자동 문제 형식 변환</li>
+      <li><strong>성장률 예측:</strong> 과거 점수 데이터 기반 개인 맞춤 목표 점수 도달 예측</li>
+      <li><strong>D-day 학습 알림:</strong> 시험일까지 남은 기간 및 학습 계획 관리</li>
+    </ul>
+
+    <h2 style="font-size: 20px; color: #f5f7fa; margin-top: 32px; margin-bottom: 12px;">🛠 기술 스택</h2>
+    <ul style="line-height: 1.8; color: #c0c4cc; padding-left: 20px;">
+      <li>React 19 + Vite 8 (PWA)</li>
+      <li>Electron (데스크톱 앱 지원)</li>
+      <li>Tesseract.js OCR (일본어+영어)</li>
+      <li>pdfjs-dist (PDF 텍스트 추출)</li>
+      <li>KaTeX (LaTeX 수식 렌더링)</li>
+      <li>Recharts (데이터 시각화)</li>
+      <li>Cosine similarity 기반 AI 분류 엔진</li>
+    </ul>
+
+    <h2 style="font-size: 20px; color: #f5f7fa; margin-top: 32px; margin-bottom: 12px;">📱 접속 방법</h2>
+    <p style="line-height: 1.8; color: #c0c4cc;">
+      • <strong>웹 앱 (PWA):</strong> <a href="https://leekangmmin.github.io/EJUScore/" style="color: #f0a030;">https://leekangmmin.github.io/EJUScore/</a> — 설치 없이 즉시 사용<br />
+      • <strong>iOS Safari:</strong> 공유 버튼 → "홈 화면에 추가"<br />
+      • <strong>Android Chrome:</strong> 메뉴 → "앱 설치"<br />
+      • <strong>데스크톱:</strong> Chrome/Edge 주소창 우측 설치 아이콘 클릭
+    </p>
+
+    <div style="margin-top: 48px; padding-top: 24px; border-top: 1px solid #26263c; font-size: 12px; color: #5e6878; text-align: center;">
+      <p>© 2025–2026 <a href="https://github.com/leekangmmin" style="color: #98a2b3;">Lee Kangmin</a> · MIT License</p>
+      <p style="margin-top: 4px;">
+        <a href="https://github.com/leekangmmin/EJUScore" style="color: #98a2b3;">GitHub Repository</a> ·
+        <a href="/EJUScore/sitemap.xml" style="color: #98a2b3;">Sitemap</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Fallback link for users without JS/meta refresh support -->
+  <noscript>
+    <p style="text-align: center; padding: 20px; font-size: 16px;">
+      JavaScript가 비활성화되어 있습니다.
+      <a href="https://leekangmmin.github.io/EJUScore/">EJU Score Tracker로 이동</a>
+    </p>
+  </noscript>
+
+  <!-- Google tag (gtag.js) - optional analytics -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+  -->
 </body>
 </html>
